@@ -1,0 +1,23 @@
+[project]
+name = "clipr-video"
+module = "clipr"
+repository = "https://github.com/Meet2147/clipr.git"
+python = ">=3.10"
+
+[pypi]
+publish_via = "github_actions_trusted_publishing"
+environment = "pypi"
+url = "https://pypi.org/project/clipr-video/"
+
+[build]
+sdist = "python3 -m build --sdist"
+wheel = "python3 -m build --wheel"
+
+[checks]
+tests = "PYTHONPATH=src python3 -m unittest discover -s tests"
+compile = "python3 -m compileall src/clipr examples/example_usage.py tests/test_core.py"
+
+[release]
+workflow = ".github/workflows/publish.yml"
+trigger = "Create a GitHub release after tagging a version"
+

@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clipr-video"
+version = "0.1.0"
+description = "CLIPR: Clip Improvement, Processing, and Reframing for Python."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [
+  { name = "Meet Jethwa" }
+]
+keywords = ["video", "ffmpeg", "split", "enhance", "orientation", "clipr"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Topic :: Multimedia :: Video :: Conversion",
+]
+
+[project.urls]
+Homepage = "https://github.com/Meet2147/clipr"
+Repository = "https://github.com/Meet2147/clipr.git"
+Issues = "https://github.com/Meet2147/clipr/issues"
+
+[project.scripts]
+clipr = "clipr.cli:main"
+vista = "clipr.cli:main"
+video-toolkit = "clipr.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

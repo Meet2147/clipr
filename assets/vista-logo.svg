@@ -1,0 +1,26 @@
+<svg width="720" height="240" viewBox="0 0 720 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="vistaTitle vistaDesc">
+  <title id="vistaTitle">VISTA logo</title>
+  <desc id="vistaDesc">A modern logo for the VISTA video-processing library.</desc>
+  <defs>
+    <linearGradient id="vistaGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F766E" />
+      <stop offset="100%" stop-color="#2563EB" />
+    </linearGradient>
+    <linearGradient id="vistaGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5EEAD4" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#93C5FD" stop-opacity="0.95" />
+    </linearGradient>
+  </defs>
+  <rect width="720" height="240" rx="28" fill="#08141F" />
+  <rect x="24" y="24" width="672" height="192" rx="20" fill="#0C1E2D" stroke="#18344A" />
+  <path d="M84 56 L130 184 L176 56" fill="none" stroke="url(#vistaGlow)" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="204" y="58" width="14" height="126" rx="7" fill="#CFFAFE" />
+  <circle cx="211" cy="38" r="10" fill="#5EEAD4" />
+  <path d="M262 74 H338" stroke="#CFFAFE" stroke-width="16" stroke-linecap="round" />
+  <path d="M300 74 V184" stroke="#CFFAFE" stroke-width="16" stroke-linecap="round" />
+  <path d="M382 154 C382 174 398 188 422 188 C444 188 458 176 458 160 C458 144 446 138 422 132 C398 126 386 118 386 100 C386 82 402 68 424 68 C446 68 462 80 466 98" fill="none" stroke="#CFFAFE" stroke-width="14" stroke-linecap="round" />
+  <path d="M512 74 H594" stroke="#CFFAFE" stroke-width="16" stroke-linecap="round" />
+  <path d="M553 74 V184" stroke="#CFFAFE" stroke-width="16" stroke-linecap="round" />
+  <rect x="620" y="56" width="44" height="128" rx="14" fill="url(#vistaGrad)" />
+  <path d="M642 92 L674 120 L642 148 Z" fill="#ECFEFF" />
+  <text x="82" y="214" fill="#77E7DB" font-family="Arial, Helvetica, sans-serif" font-size="24" letter-spacing="5">VIDEO IMPROVEMENT, SEGMENTATION, TRANSFORMATION, AND AUDIO</text>

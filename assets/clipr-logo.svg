@@ -1,0 +1,22 @@
+<svg width="720" height="240" viewBox="0 0 720 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="cliprTitle cliprDesc">
+  <title id="cliprTitle">CLIPR logo</title>
+  <desc id="cliprDesc">A modern logo for the CLIPR video-processing library.</desc>
+  <defs>
+    <linearGradient id="cliprGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F766E" />
+      <stop offset="100%" stop-color="#2563EB" />
+    </linearGradient>
+  </defs>
+  <rect width="720" height="240" rx="28" fill="#08141F" />
+  <rect x="24" y="24" width="672" height="192" rx="20" fill="#0C1E2D" stroke="#18344A" />
+  <path d="M110 72 C86 72 68 90 68 120 C68 150 86 168 110 168 L154 168" fill="none" stroke="#CFFAFE" stroke-width="16" stroke-linecap="round" />
+  <path d="M192 64 L192 176 L250 176" fill="none" stroke="#CFFAFE" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="282" y="58" width="14" height="126" rx="7" fill="#CFFAFE" />
+  <circle cx="289" cy="38" r="10" fill="#5EEAD4" />
+  <path d="M334 58 L334 184" stroke="#CFFAFE" stroke-width="16" stroke-linecap="round" />
+  <path d="M334 58 L392 58 C416 58 432 74 432 98 C432 122 416 138 392 138 L334 138" fill="none" stroke="#CFFAFE" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M468 58 L468 184" stroke="#CFFAFE" stroke-width="16" stroke-linecap="round" />
+  <path d="M468 58 L526 58 C550 58 566 74 566 98 C566 118 554 132 534 136 L570 184" fill="none" stroke="#CFFAFE" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="602" y="56" width="44" height="128" rx="14" fill="url(#cliprGrad)" />
+  <path d="M624 92 L656 120 L624 148 Z" fill="#ECFEFF" />
+  <text x="82" y="214" fill="#77E7DB" font-family="Arial, Helvetica, sans-serif" font-size="24" letter-spacing="5">CLIP IMPROVEMENT, PROCESSING, AND REFRAMING</text>
