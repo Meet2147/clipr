@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="assets/clipr-logo.svg" alt="CLIPR logo" width="220">
-</p>
+![CLIPR logo](assets/clipr-logo.svg)
 
 # CLIPR
 
