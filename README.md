@@ -1,4 +1,4 @@
-![CLIPR logo](https://raw.githubusercontent.com/Meet2147/clipr/main/assets/clipr-logo.svg)
+![CLIPR logo](https://raw.githubusercontent.com/Meet2147/clipr/main/assets/clipr-logo.png)
 
 # CLIPR
 
